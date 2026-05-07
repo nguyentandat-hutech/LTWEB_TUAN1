@@ -1,0 +1,289 @@
+/* ============================================
+   RESET & BASE STYLES
+   ============================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Clear float */
+.clear {
+    clear: both;
+}
+
+/* ============================================
+   CONTAINER
+   ============================================ */
+#container {
+    width: 960px;
+    margin: auto;
+    background-color: #fff;
+}
+
+/* ============================================
+   HEADER
+   ============================================ */
+#header {
+    width: 100%;
+    padding: 10px 0;
+}
+
+.logo {
+    float: left;
+    width: 170px;
+    padding: 10px;
+}
+
+.logo img {
+    width: 100%;
+}
+
+.nav {
+    float: left;
+    width: 780px;
+    padding-top: 50px;
+}
+
+.nav ul {
+    list-style: none;
+    text-align: right;
+    margin: 0;
+    padding: 0 20px 0 0;
+}
+
+.nav ul li {
+    display: inline-block;
+    margin-left: 25px;
+}
+
+.nav ul li a {
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 20px;
+    font-style: italic;
+    color: #889297;
+    text-decoration: none;
+    padding-bottom: 5px;
+}
+
+.nav ul li a:hover,
+.nav ul li a.active {
+    color: #d23434;
+    border-bottom: 3px solid #626b70;
+}
+
+/* ============================================
+   SLIDER
+   ============================================ */
+#slider {
+    width: 100%;
+    overflow: hidden;
+}
+
+#slider img {
+    width: 100%;
+    display: block;
+}
+
+/* ============================================
+   ASIDE (Menu trái)
+   ============================================ */
+#aside {
+    width: 220px;
+    float: left;
+    margin: 10px;
+}
+
+#aside h2 {
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    font-style: italic;
+    color: #303131;
+    padding: 15px 0 5px 0;
+    margin-top: 10px;
+    border-bottom: 2px solid #ccc;
+}
+
+#aside ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#aside ul li {
+    border-bottom: 1px dashed #ccc;
+}
+
+#aside ul li a {
+    display: block;
+    padding: 8px 5px;
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 14px;
+    color: #555;
+    text-decoration: none;
+}
+
+#aside ul li a:hover {
+    color: #d23434;
+}
+
+/* ============================================
+   CONTENT
+   ============================================ */
+#content {
+    width: 720px;
+    float: left;
+}
+
+/* --- Mẫu thiết kế mới (3 cột grid) --- */
+.mau_thiet_ke_moi {
+    padding: 10px 0;
+}
+
+.mau_thiet_ke_moi .san_pham {
+    float: left;
+    width: 225px;
+    margin: 5px 5px 15px 5px;
+}
+
+.mau_thiet_ke_moi .san_pham .hinh_anh {
+    width: 100%;
+    overflow: hidden;
+}
+
+.mau_thiet_ke_moi .san_pham .hinh_anh img {
+    width: 100%;
+}
+
+.mau_thiet_ke_moi .san_pham h3 {
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    color: #303131;
+    padding: 8px 0 3px 0;
+}
+
+.mau_thiet_ke_moi .san_pham p {
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 12px;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* --- Nội thất cao cấp (3 cột grid) --- */
+.noi_that_cao_cap {
+    padding: 10px 0;
+}
+
+.san_pham_cao_cap {
+    float: left;
+    width: 225px;
+    margin: 5px 5px 20px 5px;
+    padding-bottom: 10px;
+}
+
+.san_pham_cao_cap .hinh_anh {
+    width: 100%;
+    overflow: hidden;
+}
+
+.san_pham_cao_cap .hinh_anh img {
+    width: 100%;
+}
+
+.san_pham_cao_cap h3 {
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    color: #d23434;
+    padding: 8px 0 3px 0;
+}
+
+.san_pham_cao_cap p {
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 12px;
+    color: #666;
+    line-height: 1.5;
+    padding: 0 0 8px 0;
+}
+
+.btn_chi_tiet {
+    display: inline-block;
+    float: right;
+    padding: 4px 15px;
+    background-color: #d23434;
+    color: #fff;
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.btn_chi_tiet:hover {
+    background-color: #a82828;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+#footer {
+    width: 940px;
+    height: 100px;
+    background-color: #333637;
+    color: #fff;
+    margin: 10px auto;
+    padding: 20px;
+}
+
+.footer_left {
+    float: left;
+    width: 600px;
+}
+
+.footer_left .footer_title {
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.footer_left p {
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.footer_right {
+    float: right;
+    padding-top: 20px;
+}
+
+.footer_right a {
+    display: inline-block;
+    margin-left: 10px;
+}
+
+.footer_right img {
+    width: 35px;
+    height: 35px;
+}
